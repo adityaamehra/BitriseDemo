@@ -13,6 +13,7 @@
 		88198EDC269E7C5700672903 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 88198EDB269E7C5700672903 /* Preview Assets.xcassets */; };
 		88198EE7269E7C5700672903 /* BitriseDemoTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88198EE6269E7C5700672903 /* BitriseDemoTests.swift */; };
 		88198EF2269E7C5700672903 /* BitriseDemoUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88198EF1269E7C5700672903 /* BitriseDemoUITests.swift */; };
+		88198F00269E859100672903 /* DemoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88198EFF269E859100672903 /* DemoView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -45,6 +46,7 @@
 		88198EED269E7C5700672903 /* BitriseDemoUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BitriseDemoUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		88198EF1269E7C5700672903 /* BitriseDemoUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BitriseDemoUITests.swift; sourceTree = "<group>"; };
 		88198EF3269E7C5700672903 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		88198EFF269E859100672903 /* DemoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -97,6 +99,7 @@
 			children = (
 				88198ED4269E7C5600672903 /* BitriseDemoApp.swift */,
 				88198ED6269E7C5600672903 /* ContentView.swift */,
+				88198EFF269E859100672903 /* DemoView.swift */,
 				88198ED8269E7C5700672903 /* Assets.xcassets */,
 				88198EDD269E7C5700672903 /* Info.plist */,
 				88198EDA269E7C5700672903 /* Preview Content */,
@@ -260,6 +263,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				88198ED7269E7C5600672903 /* ContentView.swift in Sources */,
+				88198F00269E859100672903 /* DemoView.swift in Sources */,
 				88198ED5269E7C5600672903 /* BitriseDemoApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
