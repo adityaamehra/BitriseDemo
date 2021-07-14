@@ -1,0 +1,585 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 50;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		88198ED5269E7C5600672903 /* BitriseDemoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88198ED4269E7C5600672903 /* BitriseDemoApp.swift */; };
+		88198ED7269E7C5600672903 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88198ED6269E7C5600672903 /* ContentView.swift */; };
+		88198ED9269E7C5700672903 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 88198ED8269E7C5700672903 /* Assets.xcassets */; };
+		88198EDC269E7C5700672903 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 88198EDB269E7C5700672903 /* Preview Assets.xcassets */; };
+		88198EE7269E7C5700672903 /* BitriseDemoTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88198EE6269E7C5700672903 /* BitriseDemoTests.swift */; };
+		88198EF2269E7C5700672903 /* BitriseDemoUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88198EF1269E7C5700672903 /* BitriseDemoUITests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		88198EE3269E7C5700672903 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 88198EC9269E7C5600672903 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 88198ED0269E7C5600672903;
+			remoteInfo = BitriseDemo;
+		};
+		88198EEE269E7C5700672903 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 88198EC9269E7C5600672903 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 88198ED0269E7C5600672903;
+			remoteInfo = BitriseDemo;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		88198ED1269E7C5600672903 /* BitriseDemo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BitriseDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		88198ED4269E7C5600672903 /* BitriseDemoApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BitriseDemoApp.swift; sourceTree = "<group>"; };
+		88198ED6269E7C5600672903 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		88198ED8269E7C5700672903 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		88198EDB269E7C5700672903 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		88198EDD269E7C5700672903 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		88198EE2269E7C5700672903 /* BitriseDemoTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BitriseDemoTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		88198EE6269E7C5700672903 /* BitriseDemoTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BitriseDemoTests.swift; sourceTree = "<group>"; };
+		88198EE8269E7C5700672903 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		88198EED269E7C5700672903 /* BitriseDemoUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BitriseDemoUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		88198EF1269E7C5700672903 /* BitriseDemoUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BitriseDemoUITests.swift; sourceTree = "<group>"; };
+		88198EF3269E7C5700672903 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		88198ECE269E7C5600672903 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		88198EDF269E7C5700672903 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		88198EEA269E7C5700672903 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		88198EC8269E7C5600672903 = {
+			isa = PBXGroup;
+			children = (
+				88198ED3269E7C5600672903 /* BitriseDemo */,
+				88198EE5269E7C5700672903 /* BitriseDemoTests */,
+				88198EF0269E7C5700672903 /* BitriseDemoUITests */,
+				88198ED2269E7C5600672903 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		88198ED2269E7C5600672903 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				88198ED1269E7C5600672903 /* BitriseDemo.app */,
+				88198EE2269E7C5700672903 /* BitriseDemoTests.xctest */,
+				88198EED269E7C5700672903 /* BitriseDemoUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		88198ED3269E7C5600672903 /* BitriseDemo */ = {
+			isa = PBXGroup;
+			children = (
+				88198ED4269E7C5600672903 /* BitriseDemoApp.swift */,
+				88198ED6269E7C5600672903 /* ContentView.swift */,
+				88198ED8269E7C5700672903 /* Assets.xcassets */,
+				88198EDD269E7C5700672903 /* Info.plist */,
+				88198EDA269E7C5700672903 /* Preview Content */,
+			);
+			path = BitriseDemo;
+			sourceTree = "<group>";
+		};
+		88198EDA269E7C5700672903 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				88198EDB269E7C5700672903 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		88198EE5269E7C5700672903 /* BitriseDemoTests */ = {
+			isa = PBXGroup;
+			children = (
+				88198EE6269E7C5700672903 /* BitriseDemoTests.swift */,
+				88198EE8269E7C5700672903 /* Info.plist */,
+			);
+			path = BitriseDemoTests;
+			sourceTree = "<group>";
+		};
+		88198EF0269E7C5700672903 /* BitriseDemoUITests */ = {
+			isa = PBXGroup;
+			children = (
+				88198EF1269E7C5700672903 /* BitriseDemoUITests.swift */,
+				88198EF3269E7C5700672903 /* Info.plist */,
+			);
+			path = BitriseDemoUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		88198ED0269E7C5600672903 /* BitriseDemo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 88198EF6269E7C5700672903 /* Build configuration list for PBXNativeTarget "BitriseDemo" */;
+			buildPhases = (
+				88198ECD269E7C5600672903 /* Sources */,
+				88198ECE269E7C5600672903 /* Frameworks */,
+				88198ECF269E7C5600672903 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BitriseDemo;
+			productName = BitriseDemo;
+			productReference = 88198ED1269E7C5600672903 /* BitriseDemo.app */;
+			productType = "com.apple.product-type.application";
+		};
+		88198EE1269E7C5700672903 /* BitriseDemoTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 88198EF9269E7C5700672903 /* Build configuration list for PBXNativeTarget "BitriseDemoTests" */;
+			buildPhases = (
+				88198EDE269E7C5700672903 /* Sources */,
+				88198EDF269E7C5700672903 /* Frameworks */,
+				88198EE0269E7C5700672903 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				88198EE4269E7C5700672903 /* PBXTargetDependency */,
+			);
+			name = BitriseDemoTests;
+			productName = BitriseDemoTests;
+			productReference = 88198EE2269E7C5700672903 /* BitriseDemoTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		88198EEC269E7C5700672903 /* BitriseDemoUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 88198EFC269E7C5700672903 /* Build configuration list for PBXNativeTarget "BitriseDemoUITests" */;
+			buildPhases = (
+				88198EE9269E7C5700672903 /* Sources */,
+				88198EEA269E7C5700672903 /* Frameworks */,
+				88198EEB269E7C5700672903 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				88198EEF269E7C5700672903 /* PBXTargetDependency */,
+			);
+			name = BitriseDemoUITests;
+			productName = BitriseDemoUITests;
+			productReference = 88198EED269E7C5700672903 /* BitriseDemoUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		88198EC9269E7C5600672903 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1250;
+				LastUpgradeCheck = 1250;
+				TargetAttributes = {
+					88198ED0269E7C5600672903 = {
+						CreatedOnToolsVersion = 12.5.1;
+					};
+					88198EE1269E7C5700672903 = {
+						CreatedOnToolsVersion = 12.5.1;
+						TestTargetID = 88198ED0269E7C5600672903;
+					};
+					88198EEC269E7C5700672903 = {
+						CreatedOnToolsVersion = 12.5.1;
+						TestTargetID = 88198ED0269E7C5600672903;
+					};
+				};
+			};
+			buildConfigurationList = 88198ECC269E7C5600672903 /* Build configuration list for PBXProject "BitriseDemo" */;
+			compatibilityVersion = "Xcode 9.3";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 88198EC8269E7C5600672903;
+			productRefGroup = 88198ED2269E7C5600672903 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				88198ED0269E7C5600672903 /* BitriseDemo */,
+				88198EE1269E7C5700672903 /* BitriseDemoTests */,
+				88198EEC269E7C5700672903 /* BitriseDemoUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		88198ECF269E7C5600672903 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				88198EDC269E7C5700672903 /* Preview Assets.xcassets in Resources */,
+				88198ED9269E7C5700672903 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		88198EE0269E7C5700672903 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		88198EEB269E7C5700672903 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		88198ECD269E7C5600672903 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				88198ED7269E7C5600672903 /* ContentView.swift in Sources */,
+				88198ED5269E7C5600672903 /* BitriseDemoApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		88198EDE269E7C5700672903 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				88198EE7269E7C5700672903 /* BitriseDemoTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		88198EE9269E7C5700672903 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				88198EF2269E7C5700672903 /* BitriseDemoUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		88198EE4269E7C5700672903 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 88198ED0269E7C5600672903 /* BitriseDemo */;
+			targetProxy = 88198EE3269E7C5700672903 /* PBXContainerItemProxy */;
+		};
+		88198EEF269E7C5700672903 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 88198ED0269E7C5600672903 /* BitriseDemo */;
+			targetProxy = 88198EEE269E7C5700672903 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		88198EF4269E7C5700672903 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.5;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		88198EF5269E7C5700672903 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.5;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		88198EF7269E7C5700672903 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_ASSET_PATHS = "\"BitriseDemo/Preview Content\"";
+				DEVELOPMENT_TEAM = BW23NG98YR;
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = BitriseDemo/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.AdityaaMehra.BitriseDemo;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		88198EF8269E7C5700672903 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_ASSET_PATHS = "\"BitriseDemo/Preview Content\"";
+				DEVELOPMENT_TEAM = BW23NG98YR;
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = BitriseDemo/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.AdityaaMehra.BitriseDemo;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		88198EFA269E7C5700672903 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = BW23NG98YR;
+				INFOPLIST_FILE = BitriseDemoTests/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.AdityaaMehra.BitriseDemoTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BitriseDemo.app/BitriseDemo";
+			};
+			name = Debug;
+		};
+		88198EFB269E7C5700672903 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = BW23NG98YR;
+				INFOPLIST_FILE = BitriseDemoTests/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.AdityaaMehra.BitriseDemoTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BitriseDemo.app/BitriseDemo";
+			};
+			name = Release;
+		};
+		88198EFD269E7C5700672903 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = BW23NG98YR;
+				INFOPLIST_FILE = BitriseDemoUITests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.AdityaaMehra.BitriseDemoUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = BitriseDemo;
+			};
+			name = Debug;
+		};
+		88198EFE269E7C5700672903 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = BW23NG98YR;
+				INFOPLIST_FILE = BitriseDemoUITests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.AdityaaMehra.BitriseDemoUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = BitriseDemo;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		88198ECC269E7C5600672903 /* Build configuration list for PBXProject "BitriseDemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				88198EF4269E7C5700672903 /* Debug */,
+				88198EF5269E7C5700672903 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		88198EF6269E7C5700672903 /* Build configuration list for PBXNativeTarget "BitriseDemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				88198EF7269E7C5700672903 /* Debug */,
+				88198EF8269E7C5700672903 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		88198EF9269E7C5700672903 /* Build configuration list for PBXNativeTarget "BitriseDemoTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				88198EFA269E7C5700672903 /* Debug */,
+				88198EFB269E7C5700672903 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		88198EFC269E7C5700672903 /* Build configuration list for PBXNativeTarget "BitriseDemoUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				88198EFD269E7C5700672903 /* Debug */,
+				88198EFE269E7C5700672903 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 88198EC9269E7C5600672903 /* Project object */;
+}
